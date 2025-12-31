@@ -1,0 +1,10 @@
+sqlalchemy
+uvicorn
+fastapi
+mysql-connector-python
+bcrypt
+python-jose
+python-multipart
+pydantic[email]
+pytest
+httpx
